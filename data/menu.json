@@ -1,0 +1,170 @@
+[
+  {
+    "id": "masala-dosa",
+    "name": {
+      "en": "Masala Dosa",
+      "hi": "Masala Dosa",
+      "es": "Dosa con Masala"
+    },
+    "description": {
+      "en": "Crisp rice crepe with spiced potato filling and chutney.",
+      "hi": "Crisp dosa with masaledar aloo aur chutney.",
+      "es": "Crepe crujiente de arroz con papa especiada y chutney."
+    },
+    "category": "breakfast",
+    "price": 160,
+    "dietary": ["vegetarian", "vegan"],
+    "allergens": [],
+    "spiceLevel": 3,
+    "popularity": 95,
+    "tags": ["comfort", "crispy", "south-indian"],
+    "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "paneer-tikka",
+    "name": {
+      "en": "Paneer Tikka",
+      "hi": "Paneer Tikka",
+      "es": "Paneer Tikka"
+    },
+    "description": {
+      "en": "Char-grilled paneer cubes with peppers, onion, and mint chutney.",
+      "hi": "Grilled paneer cubes, capsicum, pyaz aur mint chutney.",
+      "es": "Cubos de paneer a la parrilla con pimientos, cebolla y chutney."
+    },
+    "category": "starter",
+    "price": 280,
+    "dietary": ["vegetarian", "highProtein"],
+    "allergens": ["dairy"],
+    "spiceLevel": 4,
+    "popularity": 90,
+    "tags": ["spicy", "grilled", "protein"],
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "veg-biryani",
+    "name": {
+      "en": "Vegetable Biryani",
+      "hi": "Vegetable Biryani",
+      "es": "Biryani Vegetal"
+    },
+    "description": {
+      "en": "Fragrant rice cooked with vegetables, herbs, and mild spices.",
+      "hi": "Khushbudar rice, vegetables, herbs aur mild masale.",
+      "es": "Arroz aromatico con verduras, hierbas y especias suaves."
+    },
+    "category": "mainCourse",
+    "price": 240,
+    "dietary": ["vegetarian"],
+    "allergens": ["dairy"],
+    "spiceLevel": 3,
+    "popularity": 88,
+    "tags": ["comfort", "rice", "filling"],
+    "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "grilled-chicken",
+    "name": {
+      "en": "Grilled Chicken Bowl",
+      "hi": "Grilled Chicken Bowl",
+      "es": "Bowl de Pollo Grillado"
+    },
+    "description": {
+      "en": "Smoky grilled chicken with rice, salad, and lemon dressing.",
+      "hi": "Smoky grilled chicken, rice, salad aur lemon dressing.",
+      "es": "Pollo grillado con arroz, ensalada y aderezo de limon."
+    },
+    "category": "mainCourse",
+    "price": 340,
+    "dietary": ["highProtein", "glutenFree"],
+    "allergens": [],
+    "spiceLevel": 2,
+    "popularity": 84,
+    "tags": ["protein", "healthy", "filling"],
+    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "garden-salad",
+    "name": {
+      "en": "Garden Salad",
+      "hi": "Garden Salad",
+      "es": "Ensalada Fresca"
+    },
+    "description": {
+      "en": "Fresh greens, cucumber, tomato, seeds, and citrus dressing.",
+      "hi": "Fresh greens, cucumber, tomato, seeds aur citrus dressing.",
+      "es": "Hojas frescas, pepino, tomate, semillas y aderezo citrico."
+    },
+    "category": "salad",
+    "price": 190,
+    "dietary": ["vegetarian", "vegan", "glutenFree"],
+    "allergens": ["seeds"],
+    "spiceLevel": 1,
+    "popularity": 76,
+    "tags": ["light", "healthy", "fresh"],
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "tomato-soup",
+    "name": {
+      "en": "Tomato Basil Soup",
+      "hi": "Tomato Basil Soup",
+      "es": "Sopa de Tomate"
+    },
+    "description": {
+      "en": "Warm tomato soup with basil, pepper, and toasted bread.",
+      "hi": "Warm tomato soup with basil, pepper aur toasted bread.",
+      "es": "Sopa caliente de tomate con albahaca, pimienta y pan tostado."
+    },
+    "category": "starter",
+    "price": 140,
+    "dietary": ["vegetarian"],
+    "allergens": ["gluten"],
+    "spiceLevel": 1,
+    "popularity": 72,
+    "tags": ["light", "comfort", "warm"],
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "brownie",
+    "name": {
+      "en": "Chocolate Brownie",
+      "hi": "Chocolate Brownie",
+      "es": "Brownie de Chocolate"
+    },
+    "description": {
+      "en": "Soft chocolate brownie served with vanilla ice cream.",
+      "hi": "Soft chocolate brownie with vanilla ice cream.",
+      "es": "Brownie suave de chocolate con helado de vainilla."
+    },
+    "category": "dessert",
+    "price": 180,
+    "dietary": ["vegetarian"],
+    "allergens": ["dairy", "gluten", "nuts"],
+    "spiceLevel": 0,
+    "popularity": 82,
+    "tags": ["sweet", "dessert", "comfort"],
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "fresh-lime-soda",
+    "name": {
+      "en": "Fresh Lime Soda",
+      "hi": "Fresh Lime Soda",
+      "es": "Soda de Lima"
+    },
+    "description": {
+      "en": "Refreshing sweet-salted lime soda with mint.",
+      "hi": "Refreshing sweet-salted lime soda with mint.",
+      "es": "Soda refrescante de lima dulce-salada con menta."
+    },
+    "category": "beverage",
+    "price": 90,
+    "dietary": ["vegetarian", "vegan", "glutenFree"],
+    "allergens": [],
+    "spiceLevel": 0,
+    "popularity": 79,
+    "tags": ["fresh", "light", "drink"],
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=600&q=80"
+  }
+]

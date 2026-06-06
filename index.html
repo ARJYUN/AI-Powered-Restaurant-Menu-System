@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Menu Assistant - QR Ordering MVP</title>
+  <link rel="preconnect" href="https://api.qrserver.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow" data-i18n="projectLabel">AI Powered Hotel Menu Assistant</p>
+        <h1 data-i18n="appTitle">QR Based Ordering System</h1>
+      </div>
+      <div class="topbar-actions">
+        <span class="table-pill" id="tableDisplay">Table 1</span>
+        <div id="languageToggle" class="language-toggle" aria-label="Language selector"></div>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <section class="panel qr-panel" aria-labelledby="qrTitle">
+        <div>
+          <p class="section-kicker" data-i18n="entryPoint">Customer entry point</p>
+          <h2 id="qrTitle" data-i18n="qrTitle">Generate table QR</h2>
+          <p class="muted" data-i18n="qrHelp">Scan this code to open the digital menu for the selected table.</p>
+        </div>
+
+        <div class="qr-content">
+          <div class="qr-frame">
+            <img id="qrImage" alt="QR code that opens the restaurant menu">
+          </div>
+          <div class="qr-controls">
+            <label for="qrUrlInput" data-i18n="menuUrl">Menu URL</label>
+            <input id="qrUrlInput" type="url" autocomplete="url">
+
+            <label for="tableInput" data-i18n="tableNumber">Table number</label>
+            <input id="tableInput" type="number" min="1" max="99" value="1">
+
+            <div class="button-row">
+              <button id="generateQrBtn" class="primary-button" type="button" data-i18n="generateQr">Generate QR</button>
+              <button id="copyQrBtn" class="secondary-button" type="button" data-i18n="copyLink">Copy link</button>
+            </div>
+            <p id="qrStatus" class="status-text" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel filter-panel" aria-labelledby="filterTitle">
+        <p class="section-kicker" data-i18n="filterKicker">Diet and allergy checks</p>
+        <h2 id="filterTitle" data-i18n="filterTitle">Smart filters</h2>
+        <div id="filterModule"></div>
+      </section>
+
+      <section class="panel menu-panel" aria-labelledby="menuTitle">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker" data-i18n="menuKicker">Shared JSON menu data</p>
+            <h2 id="menuTitle" data-i18n="menuTitle">Menu</h2>
+          </div>
+          <span id="menuCount" class="count-pill">0 items</span>
+        </div>
+        <div id="menuGrid" class="menu-grid"></div>
+      </section>
+
+      <section class="panel recommendation-panel" aria-labelledby="recommendationTitle">
+        <p class="section-kicker" data-i18n="recommendationKicker">Personal choice support</p>
+        <h2 id="recommendationTitle" data-i18n="recommendationTitle">Recommendations</h2>
+        <div id="recommendationModule"></div>
+      </section>
+
+      <section class="panel chatbot-panel" aria-labelledby="chatbotTitle">
+        <p class="section-kicker" data-i18n="chatbotKicker">Menu assistant</p>
+        <h2 id="chatbotTitle" data-i18n="chatbotTitle">Chatbot</h2>
+        <div id="chatbotModule"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
