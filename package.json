@@ -1,0 +1,25 @@
+{
+  "name": "ai-powered-restaurant-menu-system",
+  "version": "1.0.0",
+  "description": "This small demo implements rule-based dietary and allergen filtering for a restaurant menu.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ARJYUN/AI-Powered-Restaurant-Menu-System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ARJYUN/AI-Powered-Restaurant-Menu-System/issues"
+  },
+  "homepage": "https://github.com/ARJYUN/AI-Powered-Restaurant-Menu-System#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {}
+}

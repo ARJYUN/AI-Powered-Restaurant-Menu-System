@@ -1,0 +1,52 @@
+[
+    {
+      "id": 1,
+      "name": "Chicken Biryani",
+      "price": 180,
+      "ingredients": ["chicken", "rice", "spices"],
+      "tags": ["non-veg", "spicy"],
+      "dietary": ["gluten-free"]
+    },
+    {
+      "id": 2,
+      "name": "Paneer Butter Masala",
+      "price": 220,
+      "ingredients": ["paneer", "butter", "cream", "tomato"],
+      "tags": ["vegetarian"],
+      "dietary": ["vegetarian"]
+    },
+    {
+      "id": 3,
+      "name": "Vegan Buddha Bowl",
+      "price": 200,
+      "ingredients": ["quinoa", "chickpeas", "avocado", "spinach"],
+      "tags": ["vegan"],
+      "dietary": ["vegan", "gluten-free"]
+    },
+    {
+      "id": 4,
+      "name": "Grilled Chicken Tikka",
+      "price": 250,
+      "ingredients": ["chicken", "yogurt", "spices"],
+      "tags": ["non-veg"],
+      "dietary": ["gluten-free"]
+    },
+    {
+      "id": 5,
+      "name": "Classic Caesar Salad",
+      "price": 150,
+      "ingredients": ["lettuce", "parmesan", "croutons"],
+      "tags": ["salad"],
+      "dietary": []
+    },
+    {
+        "id": 1,
+        "name": "Chicken Biryani",
+        "price": 180,
+        "category": "Main Course",
+        "description": "Traditional spicy chicken biryani",
+        "ingredients": ["chicken", "rice", "spices"],
+        "tags": ["non-veg", "spicy"],
+        "dietary": ["gluten-free"]
+      }
+  ]
