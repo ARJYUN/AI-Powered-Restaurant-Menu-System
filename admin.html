@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Smart Menu Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Restaurant Staff Portal</p>
+        <h1>Live Order Tracking</h1>
+      </div>
+      <div class="topbar-actions">
+        <a href="index.html" class="ghost-button" style="text-decoration: none;">Back to Menu</a>
+      </div>
+    </header>
+
+    <main class="dashboard" style="grid-template-columns: 1fr;">
+      <section class="panel">
+        <div class="section-heading">
+          <h2>Active Orders</h2>
+          <button id="refreshBtn" class="secondary-button" style="min-height: 38px; padding: 6px 14px;">Refresh</button>
+        </div>
+        <div id="ordersContainer" class="menu-grid">
+          <p class="muted">Loading orders...</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    async function fetchOrders() {
+      const container = document.getElementById('ordersContainer');
+      try {
+        const res = await fetch('/api/orders');
+        const orders = await res.json();
+
+        if (orders.length === 0) {
+          container.innerHTML = `<p class="muted">No orders placed yet.</p>`;
+          return;
+        }
+
+        // Sort orders so newer ones appear at the top
+        orders.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+
+        container.innerHTML = orders.map(order => {
+          const time = new Date(order.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+          let statusColor = "var(--muted)";
+          if (order.status === "pending") statusColor = "var(--gold)";
+          if (order.status === "completed") statusColor = "var(--ok)";
+
+          return `
+            <article class="mini-card" style="border-left-color: ${statusColor}; padding: 20px;">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <strong style="font-size: 1.2rem;">Table ${order.tableNumber}</strong>
+                <span style="color: ${statusColor}; font-weight: 700; text-transform: uppercase; font-size: 0.8rem; background: ${statusColor}22; padding: 4px 8px; border-radius: 6px;">
+                  ${order.status}
+                </span>
+              </div>
+              <h3 style="margin: 12px 0 4px; font-weight: 700; color: var(--text);">${order.itemName}</h3>
+              <p style="margin: 0 0 16px; font-size: 0.9rem; color: var(--muted);">Order #${order.id} &bull; ${time} &bull; Rs ${order.price}</p>
+              ${order.status === "pending" ? `
+                <button class="primary-button" onclick="updateStatus(${order.id}, 'completed')" style="width: 100%; min-height: 40px;">Mark Completed</button>
+              ` : `
+                <button class="ghost-button" disabled style="width: 100%; min-height: 40px; opacity: 0.5;">Completed</button>
+              `}
+            </article>
+          `;
+        }).join('');
+      } catch (err) {
+        container.innerHTML = `<p class="muted" style="color: var(--accent)">Failed to load orders.</p>`;
+      }
+    }
+
+    async function updateStatus(orderId, status) {
+      try {
+        await fetch(`/api/orders/${orderId}/status`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ status })
+        });
+        fetchOrders();
+      } catch (err) {
+        alert("Failed to update status");
+      }
+    }
+
+    document.getElementById('refreshBtn').addEventListener('click', () => {
+      const btn = document.getElementById('refreshBtn');
+      btn.textContent = "Refreshing...";
+      fetchOrders().then(() => {
+        setTimeout(() => btn.textContent = "Refresh", 500);
+      });
+    });
+
+    // Auto refresh every 5 seconds
+    setInterval(fetchOrders, 5000);
+    fetchOrders();
+  </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "ai-powered-smart-menu",
+  "version": "1.0.0",
+  "description": "Integrated AI Powered Smart Menu Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

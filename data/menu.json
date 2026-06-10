@@ -1,0 +1,1417 @@
+[
+  {
+    "id": "masala-dosa",
+    "name": {
+      "en": "Masala Dosa",
+      "hi": "Masala Dosa",
+      "es": "Dosa con Masala"
+    },
+    "description": {
+      "en": "Crisp rice crepe with spiced potato filling and chutney.",
+      "hi": "Crisp dosa with masaledar aloo aur chutney.",
+      "es": "Crepe crujiente de arroz con papa especiada y chutney."
+    },
+    "category": "breakfast",
+    "price": 160,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [],
+    "spiceLevel": 3,
+    "popularity": 95,
+    "tags": [
+      "comfort",
+      "crispy",
+      "south-indian"
+    ],
+    "image": "https://vismaifood.com/storage/app/uploads/public/8b4/19e/427/thumb__700_0_0_0_auto.jpg"
+  },
+  {
+    "id": "paneer-tikka",
+    "name": {
+      "en": "Paneer Tikka",
+      "hi": "Paneer Tikka",
+      "es": "Paneer Tikka"
+    },
+    "description": {
+      "en": "Char-grilled paneer cubes with peppers, onion, and mint chutney.",
+      "hi": "Grilled paneer cubes, capsicum, pyaz aur mint chutney.",
+      "es": "Cubos de paneer a la parrilla con pimientos, cebolla y chutney."
+    },
+    "category": "starter",
+    "price": 280,
+    "dietary": [
+      "vegetarian",
+      "highProtein"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 4,
+    "popularity": 90,
+    "tags": [
+      "spicy",
+      "grilled",
+      "protein"
+    ],
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "veg-biryani",
+    "name": {
+      "en": "Vegetable Biryani",
+      "hi": "Vegetable Biryani",
+      "es": "Biryani Vegetal"
+    },
+    "description": {
+      "en": "Fragrant rice cooked with vegetables, herbs, and mild spices.",
+      "hi": "Khushbudar rice, vegetables, herbs aur mild masale.",
+      "es": "Arroz aromatico con verduras, hierbas y especias suaves."
+    },
+    "category": "mainCourse",
+    "price": 240,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 3,
+    "popularity": 88,
+    "tags": [
+      "comfort",
+      "rice",
+      "filling"
+    ],
+    "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "grilled-chicken",
+    "name": {
+      "en": "Grilled Chicken Bowl",
+      "hi": "Grilled Chicken Bowl",
+      "es": "Bowl de Pollo Grillado"
+    },
+    "description": {
+      "en": "Smoky grilled chicken with rice, salad, and lemon dressing.",
+      "hi": "Smoky grilled chicken, rice, salad aur lemon dressing.",
+      "es": "Pollo grillado con arroz, ensalada y aderezo de limon."
+    },
+    "category": "mainCourse",
+    "price": 340,
+    "dietary": [
+      "highProtein",
+      "glutenFree"
+    ],
+    "allergens": [],
+    "spiceLevel": 2,
+    "popularity": 84,
+    "tags": [
+      "protein",
+      "healthy",
+      "filling"
+    ],
+    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "garden-salad",
+    "name": {
+      "en": "Garden Salad",
+      "hi": "Garden Salad",
+      "es": "Ensalada Fresca"
+    },
+    "description": {
+      "en": "Fresh greens, cucumber, tomato, seeds, and citrus dressing.",
+      "hi": "Fresh greens, cucumber, tomato, seeds aur citrus dressing.",
+      "es": "Hojas frescas, pepino, tomate, semillas y aderezo citrico."
+    },
+    "category": "salad",
+    "price": 190,
+    "dietary": [
+      "vegetarian",
+      "vegan",
+      "glutenFree"
+    ],
+    "allergens": [
+      "seeds"
+    ],
+    "spiceLevel": 1,
+    "popularity": 76,
+    "tags": [
+      "light",
+      "healthy",
+      "fresh"
+    ],
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "tomato-soup",
+    "name": {
+      "en": "Tomato Basil Soup",
+      "hi": "Tomato Basil Soup",
+      "es": "Sopa de Tomate"
+    },
+    "description": {
+      "en": "Warm tomato soup with basil, pepper, and toasted bread.",
+      "hi": "Warm tomato soup with basil, pepper aur toasted bread.",
+      "es": "Sopa caliente de tomate con albahaca, pimienta y pan tostado."
+    },
+    "category": "starter",
+    "price": 140,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 1,
+    "popularity": 72,
+    "tags": [
+      "light",
+      "comfort",
+      "warm"
+    ],
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "brownie",
+    "name": {
+      "en": "Chocolate Brownie",
+      "hi": "Chocolate Brownie",
+      "es": "Brownie de Chocolate"
+    },
+    "description": {
+      "en": "Soft chocolate brownie served with vanilla ice cream.",
+      "hi": "Soft chocolate brownie with vanilla ice cream.",
+      "es": "Brownie suave de chocolate con helado de vainilla."
+    },
+    "category": "dessert",
+    "price": 180,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten",
+      "nuts"
+    ],
+    "spiceLevel": 0,
+    "popularity": 82,
+    "tags": [
+      "sweet",
+      "dessert",
+      "comfort"
+    ],
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "fresh-lime-soda",
+    "name": {
+      "en": "Fresh Lime Soda",
+      "hi": "Fresh Lime Soda",
+      "es": "Soda de Lima"
+    },
+    "description": {
+      "en": "Refreshing sweet-salted lime soda with mint.",
+      "hi": "Refreshing sweet-salted lime soda with mint.",
+      "es": "Soda refrescante de lima dulce-salada con menta."
+    },
+    "category": "beverage",
+    "price": 90,
+    "dietary": [
+      "vegetarian",
+      "vegan",
+      "glutenFree"
+    ],
+    "allergens": [],
+    "spiceLevel": 0,
+    "popularity": 79,
+    "tags": [
+      "fresh",
+      "light",
+      "drink"
+    ],
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "butter-chicken",
+    "name": {
+      "en": "Butter Chicken",
+      "hi": "Butter Chicken",
+      "ml": "Butter Chicken"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Butter Chicken.",
+      "hi": "Swadisht aur taja Butter Chicken.",
+      "ml": "Ruchikaramaya Butter Chicken."
+    },
+    "category": "mainCourse",
+    "price": 320,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 73,
+    "tags": [
+      "crispy",
+      "grilled"
+    ],
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "palak-paneer",
+    "name": {
+      "en": "Palak Paneer",
+      "hi": "Palak Paneer",
+      "ml": "Palak Paneer"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Palak Paneer.",
+      "hi": "Swadisht aur taja Palak Paneer.",
+      "ml": "Ruchikaramaya Palak Paneer."
+    },
+    "category": "mainCourse",
+    "price": 370,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 3,
+    "popularity": 89,
+    "tags": [
+      "comfort",
+      "protein"
+    ],
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "dal-makhani",
+    "name": {
+      "en": "Dal Makhani",
+      "hi": "Dal Makhani",
+      "ml": "Dal Makhani"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Dal Makhani.",
+      "hi": "Swadisht aur taja Dal Makhani.",
+      "ml": "Ruchikaramaya Dal Makhani."
+    },
+    "category": "mainCourse",
+    "price": 160,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 2,
+    "popularity": 76,
+    "tags": [
+      "protein",
+      "healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "chole-bhature",
+    "name": {
+      "en": "Chole Bhature",
+      "hi": "Chole Bhature",
+      "ml": "Chole Bhature"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Chole Bhature.",
+      "hi": "Swadisht aur taja Chole Bhature.",
+      "ml": "Ruchikaramaya Chole Bhature."
+    },
+    "category": "dessert",
+    "price": 400,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "popularity": 87,
+    "tags": [
+      "healthy",
+      "rice"
+    ],
+    "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "aloo-gobi",
+    "name": {
+      "en": "Aloo Gobi",
+      "hi": "Aloo Gobi",
+      "ml": "Aloo Gobi"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Aloo Gobi.",
+      "hi": "Swadisht aur taja Aloo Gobi.",
+      "ml": "Ruchikaramaya Aloo Gobi."
+    },
+    "category": "salad",
+    "price": 430,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 1,
+    "popularity": 84,
+    "tags": [
+      "sweet",
+      "rice"
+    ],
+    "image": "https://images.unsplash.com/photo-1484723091791-c0e7e14f135b?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "mutton-rogan-josh",
+    "name": {
+      "en": "Mutton Rogan Josh",
+      "hi": "Mutton Rogan Josh",
+      "ml": "Mutton Rogan Josh"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Mutton Rogan Josh.",
+      "hi": "Swadisht aur taja Mutton Rogan Josh.",
+      "ml": "Ruchikaramaya Mutton Rogan Josh."
+    },
+    "category": "mainCourse",
+    "price": 370,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "spiceLevel": 1,
+    "popularity": 71,
+    "tags": [
+      "light",
+      "grilled"
+    ],
+    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "chicken-tikka-masala",
+    "name": {
+      "en": "Chicken Tikka Masala",
+      "hi": "Chicken Tikka Masala",
+      "ml": "Chicken Tikka Masala"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Chicken Tikka Masala.",
+      "hi": "Swadisht aur taja Chicken Tikka Masala.",
+      "ml": "Ruchikaramaya Chicken Tikka Masala."
+    },
+    "category": "mainCourse",
+    "price": 370,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 5,
+    "popularity": 75,
+    "tags": [
+      "grilled",
+      "crispy"
+    ],
+    "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "malai-kofta",
+    "name": {
+      "en": "Malai Kofta",
+      "hi": "Malai Kofta",
+      "ml": "Malai Kofta"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Malai Kofta.",
+      "hi": "Swadisht aur taja Malai Kofta.",
+      "ml": "Ruchikaramaya Malai Kofta."
+    },
+    "category": "starter",
+    "price": 390,
+    "dietary": [
+      "highProtein",
+      "glutenFree"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "spiceLevel": 2,
+    "popularity": 92,
+    "tags": [
+      "rice",
+      "grilled"
+    ],
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "kadai-paneer",
+    "name": {
+      "en": "Kadai Paneer",
+      "hi": "Kadai Paneer",
+      "ml": "Kadai Paneer"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Kadai Paneer.",
+      "hi": "Swadisht aur taja Kadai Paneer.",
+      "ml": "Ruchikaramaya Kadai Paneer."
+    },
+    "category": "mainCourse",
+    "price": 180,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 73,
+    "tags": [
+      "crispy",
+      "light"
+    ],
+    "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "fish-curry",
+    "name": {
+      "en": "Fish Curry",
+      "hi": "Fish Curry",
+      "ml": "Fish Curry"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Fish Curry.",
+      "hi": "Swadisht aur taja Fish Curry.",
+      "ml": "Ruchikaramaya Fish Curry."
+    },
+    "category": "mainCourse",
+    "price": 160,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "spiceLevel": 2,
+    "popularity": 94,
+    "tags": [
+      "light",
+      "protein"
+    ],
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "prawn-masala",
+    "name": {
+      "en": "Prawn Masala",
+      "hi": "Prawn Masala",
+      "ml": "Prawn Masala"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Prawn Masala.",
+      "hi": "Swadisht aur taja Prawn Masala.",
+      "ml": "Ruchikaramaya Prawn Masala."
+    },
+    "category": "beverage",
+    "price": 190,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "spiceLevel": 0,
+    "popularity": 82,
+    "tags": [
+      "spicy",
+      "comfort"
+    ],
+    "image": "https://images.unsplash.com/photo-1499028344343-cd173ffc68a9?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "mushroom-risotto",
+    "name": {
+      "en": "Mushroom Risotto",
+      "hi": "Mushroom Risotto",
+      "ml": "Mushroom Risotto"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Mushroom Risotto.",
+      "hi": "Swadisht aur taja Mushroom Risotto.",
+      "ml": "Ruchikaramaya Mushroom Risotto."
+    },
+    "category": "salad",
+    "price": 200,
+    "dietary": [
+      "highProtein",
+      "glutenFree"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 3,
+    "popularity": 79,
+    "tags": [
+      "comfort",
+      "protein"
+    ],
+    "image": "https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "spaghetti-carbonara",
+    "name": {
+      "en": "Spaghetti Carbonara",
+      "hi": "Spaghetti Carbonara",
+      "ml": "Spaghetti Carbonara"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Spaghetti Carbonara.",
+      "hi": "Swadisht aur taja Spaghetti Carbonara.",
+      "ml": "Ruchikaramaya Spaghetti Carbonara."
+    },
+    "category": "mainCourse",
+    "price": 440,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 1,
+    "popularity": 73,
+    "tags": [
+      "rice",
+      "sweet"
+    ],
+    "image": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "margherita-pizza",
+    "name": {
+      "en": "Margherita Pizza",
+      "hi": "Margherita Pizza",
+      "ml": "Margherita Pizza"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Margherita Pizza.",
+      "hi": "Swadisht aur taja Margherita Pizza.",
+      "ml": "Ruchikaramaya Margherita Pizza."
+    },
+    "category": "mainCourse",
+    "price": 280,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "seeds"
+    ],
+    "spiceLevel": 3,
+    "popularity": 82,
+    "tags": [
+      "protein",
+      "comfort"
+    ],
+    "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "pepperoni-pizza",
+    "name": {
+      "en": "Pepperoni Pizza",
+      "hi": "Pepperoni Pizza",
+      "ml": "Pepperoni Pizza"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Pepperoni Pizza.",
+      "hi": "Swadisht aur taja Pepperoni Pizza.",
+      "ml": "Ruchikaramaya Pepperoni Pizza."
+    },
+    "category": "mainCourse",
+    "price": 410,
+    "dietary": [],
+    "allergens": [
+      "seeds"
+    ],
+    "spiceLevel": 1,
+    "popularity": 87,
+    "tags": [
+      "fresh",
+      "light"
+    ],
+    "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "caesar-salad",
+    "name": {
+      "en": "Caesar Salad",
+      "hi": "Caesar Salad",
+      "ml": "Caesar Salad"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Caesar Salad.",
+      "hi": "Swadisht aur taja Caesar Salad.",
+      "ml": "Ruchikaramaya Caesar Salad."
+    },
+    "category": "salad",
+    "price": 220,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "seeds"
+    ],
+    "spiceLevel": 0,
+    "popularity": 97,
+    "tags": [
+      "grilled",
+      "rice"
+    ],
+    "image": "https://images.unsplash.com/photo-1460306855393-0410f61241c7?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "greek-salad",
+    "name": {
+      "en": "Greek Salad",
+      "hi": "Greek Salad",
+      "ml": "Greek Salad"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Greek Salad.",
+      "hi": "Swadisht aur taja Greek Salad.",
+      "ml": "Ruchikaramaya Greek Salad."
+    },
+    "category": "salad",
+    "price": 270,
+    "dietary": [
+      "glutenFree"
+    ],
+    "allergens": [],
+    "spiceLevel": 1,
+    "popularity": 73,
+    "tags": [
+      "grilled",
+      "rice"
+    ],
+    "image": "https://images.unsplash.com/photo-1512152272829-408c258a5094?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "minestrone-soup",
+    "name": {
+      "en": "Minestrone Soup",
+      "hi": "Minestrone Soup",
+      "ml": "Minestrone Soup"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Minestrone Soup.",
+      "hi": "Swadisht aur taja Minestrone Soup.",
+      "ml": "Ruchikaramaya Minestrone Soup."
+    },
+    "category": "starter",
+    "price": 170,
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 1,
+    "popularity": 72,
+    "tags": [
+      "fresh",
+      "healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "french-onion-soup",
+    "name": {
+      "en": "French Onion Soup",
+      "hi": "French Onion Soup",
+      "ml": "French Onion Soup"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of French Onion Soup.",
+      "hi": "Swadisht aur taja French Onion Soup.",
+      "ml": "Ruchikaramaya French Onion Soup."
+    },
+    "category": "starter",
+    "price": 180,
+    "dietary": [
+      "glutenFree"
+    ],
+    "allergens": [
+      "seeds"
+    ],
+    "spiceLevel": 1,
+    "popularity": 89,
+    "tags": [
+      "grilled",
+      "comfort"
+    ],
+    "image": "https://images.unsplash.com/photo-1504544750208-dc0358e63f7f?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "garlic-bread",
+    "name": {
+      "en": "Garlic Bread",
+      "hi": "Garlic Bread",
+      "ml": "Garlic Bread"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Garlic Bread.",
+      "hi": "Swadisht aur taja Garlic Bread.",
+      "ml": "Ruchikaramaya Garlic Bread."
+    },
+    "category": "starter",
+    "price": 310,
+    "dietary": [
+      "highProtein",
+      "glutenFree"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 2,
+    "popularity": 85,
+    "tags": [
+      "comfort",
+      "light"
+    ],
+    "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "bruschetta",
+    "name": {
+      "en": "Bruschetta",
+      "hi": "Bruschetta",
+      "ml": "Bruschetta"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Bruschetta.",
+      "hi": "Swadisht aur taja Bruschetta.",
+      "ml": "Ruchikaramaya Bruschetta."
+    },
+    "category": "starter",
+    "price": 400,
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergens": [],
+    "spiceLevel": 2,
+    "popularity": 83,
+    "tags": [
+      "sweet",
+      "rice"
+    ],
+    "image": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "spring-rolls",
+    "name": {
+      "en": "Spring Rolls",
+      "hi": "Spring Rolls",
+      "ml": "Spring Rolls"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Spring Rolls.",
+      "hi": "Swadisht aur taja Spring Rolls.",
+      "ml": "Ruchikaramaya Spring Rolls."
+    },
+    "category": "starter",
+    "price": 370,
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 3,
+    "popularity": 76,
+    "tags": [
+      "comfort",
+      "rice"
+    ],
+    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "hakka-noodles",
+    "name": {
+      "en": "Hakka Noodles",
+      "hi": "Hakka Noodles",
+      "ml": "Hakka Noodles"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Hakka Noodles.",
+      "hi": "Swadisht aur taja Hakka Noodles.",
+      "ml": "Ruchikaramaya Hakka Noodles."
+    },
+    "category": "starter",
+    "price": 190,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 86,
+    "tags": [
+      "protein",
+      "healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1633383718081-22ac93e3db65?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "veg-manchurian",
+    "name": {
+      "en": "Veg Manchurian",
+      "hi": "Veg Manchurian",
+      "ml": "Veg Manchurian"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Veg Manchurian.",
+      "hi": "Swadisht aur taja Veg Manchurian.",
+      "ml": "Ruchikaramaya Veg Manchurian."
+    },
+    "category": "beverage",
+    "price": 150,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 87,
+    "tags": [
+      "fresh",
+      "sweet"
+    ],
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "chicken-fried-rice",
+    "name": {
+      "en": "Chicken Fried Rice",
+      "hi": "Chicken Fried Rice",
+      "ml": "Chicken Fried Rice"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Chicken Fried Rice.",
+      "hi": "Swadisht aur taja Chicken Fried Rice.",
+      "ml": "Ruchikaramaya Chicken Fried Rice."
+    },
+    "category": "mainCourse",
+    "price": 210,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 89,
+    "tags": [
+      "grilled",
+      "sweet"
+    ],
+    "image": "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "dim-sum",
+    "name": {
+      "en": "Dim Sum",
+      "hi": "Dim Sum",
+      "ml": "Dim Sum"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Dim Sum.",
+      "hi": "Swadisht aur taja Dim Sum.",
+      "ml": "Ruchikaramaya Dim Sum."
+    },
+    "category": "salad",
+    "price": 370,
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "spiceLevel": 0,
+    "popularity": 98,
+    "tags": [
+      "crispy"
+    ],
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "pad-thai",
+    "name": {
+      "en": "Pad Thai",
+      "hi": "Pad Thai",
+      "ml": "Pad Thai"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Pad Thai.",
+      "hi": "Swadisht aur taja Pad Thai.",
+      "ml": "Ruchikaramaya Pad Thai."
+    },
+    "category": "salad",
+    "price": 270,
+    "dietary": [
+      "glutenFree"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 1,
+    "popularity": 74,
+    "tags": [
+      "spicy",
+      "light"
+    ],
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "sushi-platter",
+    "name": {
+      "en": "Sushi Platter",
+      "hi": "Sushi Platter",
+      "ml": "Sushi Platter"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Sushi Platter.",
+      "hi": "Swadisht aur taja Sushi Platter.",
+      "ml": "Ruchikaramaya Sushi Platter."
+    },
+    "category": "mainCourse",
+    "price": 180,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 73,
+    "tags": [
+      "crispy",
+      "fresh"
+    ],
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "tacos",
+    "name": {
+      "en": "Tacos",
+      "hi": "Tacos",
+      "ml": "Tacos"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Tacos.",
+      "hi": "Swadisht aur taja Tacos.",
+      "ml": "Ruchikaramaya Tacos."
+    },
+    "category": "mainCourse",
+    "price": 170,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "seeds"
+    ],
+    "spiceLevel": 2,
+    "popularity": 83,
+    "tags": [
+      "spicy",
+      "sweet"
+    ],
+    "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "chicken-burrito",
+    "name": {
+      "en": "Chicken Burrito",
+      "hi": "Chicken Burrito",
+      "ml": "Chicken Burrito"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Chicken Burrito.",
+      "hi": "Swadisht aur taja Chicken Burrito.",
+      "ml": "Ruchikaramaya Chicken Burrito."
+    },
+    "category": "mainCourse",
+    "price": 430,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "seeds"
+    ],
+    "spiceLevel": 2,
+    "popularity": 99,
+    "tags": [
+      "sweet",
+      "fresh"
+    ],
+    "image": "https://images.unsplash.com/photo-1484723091791-c0e7e14f135b?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "cheese-nachos",
+    "name": {
+      "en": "Cheese Nachos",
+      "hi": "Cheese Nachos",
+      "ml": "Cheese Nachos"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Cheese Nachos.",
+      "hi": "Swadisht aur taja Cheese Nachos.",
+      "ml": "Ruchikaramaya Cheese Nachos."
+    },
+    "category": "starter",
+    "price": 370,
+    "dietary": [],
+    "allergens": [
+      "nuts"
+    ],
+    "spiceLevel": 3,
+    "popularity": 82,
+    "tags": [
+      "healthy",
+      "comfort"
+    ],
+    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "veg-quesadilla",
+    "name": {
+      "en": "Veg Quesadilla",
+      "hi": "Veg Quesadilla",
+      "ml": "Veg Quesadilla"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Veg Quesadilla.",
+      "hi": "Swadisht aur taja Veg Quesadilla.",
+      "ml": "Ruchikaramaya Veg Quesadilla."
+    },
+    "category": "mainCourse",
+    "price": 190,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "seeds"
+    ],
+    "spiceLevel": 3,
+    "popularity": 81,
+    "tags": [
+      "grilled"
+    ],
+    "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "chicken-fajitas",
+    "name": {
+      "en": "Chicken Fajitas",
+      "hi": "Chicken Fajitas",
+      "ml": "Chicken Fajitas"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Chicken Fajitas.",
+      "hi": "Swadisht aur taja Chicken Fajitas.",
+      "ml": "Ruchikaramaya Chicken Fajitas."
+    },
+    "category": "mainCourse",
+    "price": 270,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 0,
+    "popularity": 72,
+    "tags": [
+      "crispy",
+      "spicy"
+    ],
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "beef-steak",
+    "name": {
+      "en": "Beef Steak",
+      "hi": "Beef Steak",
+      "ml": "Beef Steak"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Beef Steak.",
+      "hi": "Swadisht aur taja Beef Steak.",
+      "ml": "Ruchikaramaya Beef Steak."
+    },
+    "category": "mainCourse",
+    "price": 380,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 2,
+    "popularity": 98,
+    "tags": [
+      "comfort",
+      "light"
+    ],
+    "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "bbq-pork-ribs",
+    "name": {
+      "en": "BBQ Pork Ribs",
+      "hi": "BBQ Pork Ribs",
+      "ml": "BBQ Pork Ribs"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of BBQ Pork Ribs.",
+      "hi": "Swadisht aur taja BBQ Pork Ribs.",
+      "ml": "Ruchikaramaya BBQ Pork Ribs."
+    },
+    "category": "breakfast",
+    "price": 320,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "spiceLevel": 2,
+    "popularity": 80,
+    "tags": [
+      "spicy",
+      "sweet"
+    ],
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "roast-chicken",
+    "name": {
+      "en": "Roast Chicken",
+      "hi": "Roast Chicken",
+      "ml": "Roast Chicken"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Roast Chicken.",
+      "hi": "Swadisht aur taja Roast Chicken.",
+      "ml": "Ruchikaramaya Roast Chicken."
+    },
+    "category": "mainCourse",
+    "price": 250,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 1,
+    "popularity": 96,
+    "tags": [
+      "protein",
+      "healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1499028344343-cd173ffc68a9?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "blueberry-pancakes",
+    "name": {
+      "en": "Blueberry Pancakes",
+      "hi": "Blueberry Pancakes",
+      "ml": "Blueberry Pancakes"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Blueberry Pancakes.",
+      "hi": "Swadisht aur taja Blueberry Pancakes.",
+      "ml": "Ruchikaramaya Blueberry Pancakes."
+    },
+    "category": "breakfast",
+    "price": 330,
+    "dietary": [
+      "highProtein",
+      "glutenFree"
+    ],
+    "allergens": [],
+    "spiceLevel": 2,
+    "popularity": 90,
+    "tags": [
+      "sweet",
+      "rice"
+    ],
+    "image": "https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "belgian-waffles",
+    "name": {
+      "en": "Belgian Waffles",
+      "hi": "Belgian Waffles",
+      "ml": "Belgian Waffles"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Belgian Waffles.",
+      "hi": "Swadisht aur taja Belgian Waffles.",
+      "ml": "Ruchikaramaya Belgian Waffles."
+    },
+    "category": "breakfast",
+    "price": 180,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "spiceLevel": 1,
+    "popularity": 72,
+    "tags": [
+      "crispy",
+      "fresh"
+    ],
+    "image": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "new-york-cheesecake",
+    "name": {
+      "en": "New York Cheesecake",
+      "hi": "New York Cheesecake",
+      "ml": "New York Cheesecake"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of New York Cheesecake.",
+      "hi": "Swadisht aur taja New York Cheesecake.",
+      "ml": "Ruchikaramaya New York Cheesecake."
+    },
+    "category": "breakfast",
+    "price": 170,
+    "dietary": [
+      "vegetarian"
+    ],
+    "allergens": [],
+    "spiceLevel": 2,
+    "popularity": 88,
+    "tags": [
+      "sweet",
+      "healthy"
+    ],
+    "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "tiramisu",
+    "name": {
+      "en": "Tiramisu",
+      "hi": "Tiramisu",
+      "ml": "Tiramisu"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Tiramisu.",
+      "hi": "Swadisht aur taja Tiramisu.",
+      "ml": "Ruchikaramaya Tiramisu."
+    },
+    "category": "dessert",
+    "price": 220,
+    "dietary": [
+      "glutenFree"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 72,
+    "tags": [
+      "protein",
+      "sweet"
+    ],
+    "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "ice-cream-sundae",
+    "name": {
+      "en": "Ice Cream Sundae",
+      "hi": "Ice Cream Sundae",
+      "ml": "Ice Cream Sundae"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Ice Cream Sundae.",
+      "hi": "Swadisht aur taja Ice Cream Sundae.",
+      "ml": "Ruchikaramaya Ice Cream Sundae."
+    },
+    "category": "dessert",
+    "price": 350,
+    "dietary": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 93,
+    "tags": [
+      "protein",
+      "sweet"
+    ],
+    "image": "https://images.unsplash.com/photo-1460306855393-0410f61241c7?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "fresh-fruit-platter",
+    "name": {
+      "en": "Fresh Fruit Platter",
+      "hi": "Fresh Fruit Platter",
+      "ml": "Fresh Fruit Platter"
+    },
+    "description": {
+      "en": "A highly requested and freshly prepared portion of Fresh Fruit Platter.",
+      "hi": "Swadisht aur taja Fresh Fruit Platter.",
+      "ml": "Ruchikaramaya Fresh Fruit Platter."
+    },
+    "category": "dessert",
+    "price": 250,
+    "dietary": [
+      "highProtein"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "spiceLevel": 0,
+    "popularity": 76,
+    "tags": [
+      "comfort",
+      "fresh"
+    ],
+    "image": "https://images.unsplash.com/photo-1512152272829-408c258a5094?auto=format&fit=crop&w=600&q=80"
+  }
+]
