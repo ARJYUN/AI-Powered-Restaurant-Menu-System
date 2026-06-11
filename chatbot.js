@@ -1,14 +1,16 @@
+// Module-level setup
+window.restaurantApp = window.restaurantApp || {};
+const restaurantApp = window.restaurantApp;
+
 function initChatbot() {
   restaurantApp.chatbotInitialized = true;
+  restaurantApp.chatbotScriptLoaded = true;
+
   const chatMessages = document.getElementById('chatMessages');
   const chatForm = document.getElementById('chatForm');
   const chatInput = document.getElementById('chatInput');
   const chatStatus = document.getElementById('chatStatus');
   const quickReplyButtons = document.querySelectorAll('.quick-reply');
-
-  window.restaurantApp = window.restaurantApp || {};
-  const restaurantApp = window.restaurantApp;
-  restaurantApp.chatbotScriptLoaded = true;
   let menuData = getMenuData();
 
   function getMenuData() {
@@ -276,8 +278,12 @@ function initChatbot() {
 
 restaurantApp.initChatbot = initChatbot;
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initChatbot);
-} else {
-  initChatbot();
+try {
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initChatbot);
+  } else {
+    initChatbot();
+  }
+} catch (err) {
+  console.error('Chatbot initialization error:', err.message, err.stack);
 }
