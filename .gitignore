@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+test_gemini.js
+test_new_genai.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

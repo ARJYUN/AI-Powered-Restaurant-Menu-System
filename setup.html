@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setup - SmartMenu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🍽️ SmartMenu</a>
+      <div class="nav-links">
+        <a href="admin.html" data-i18n="navLiveOrders">Live Orders</a>
+        <a href="setup.html" class="active" data-i18n="navSetup">Table Setup</a>
+      </div>
+      <div class="topbar-actions">
+        <span class="table-pill" id="tableDisplay">Table 1</span>
+        <div id="google_translate_element"></div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="app-shell">
+    <main class="dashboard centered-dashboard">
+      <section class="panel qr-panel" aria-labelledby="qrTitle">
+        <div>
+          <p class="section-kicker" data-i18n="entryPoint">Staff entry point</p>
+          <h2 id="qrTitle" data-i18n="qrTitle">Generate Table QR</h2>
+          <p class="muted" data-i18n="qrHelp">Scan this code to open the digital menu for the selected table.</p>
+        </div>
+
+        <div class="qr-content">
+          <div class="qr-frame">
+            <img id="qrImage" alt="QR code that opens the restaurant menu">
+          </div>
+          <div class="qr-controls">
+            <label for="qrUrlInput" data-i18n="menuUrl">Menu URL</label>
+            <input id="qrUrlInput" type="url" autocomplete="url">
+
+            <label for="tableInput" data-i18n="tableNumber">Table number</label>
+            <input id="tableInput" type="number" min="1" max="99" value="1">
+
+            <div class="button-row">
+              <button id="generateQrBtn" class="primary-button" type="button" data-i18n="generateQr">Generate QR</button>
+              <button id="copyQrBtn" class="secondary-button" type="button" data-i18n="copyLink">Copy link</button>
+            </div>
+            <p id="qrStatus" class="status-text" role="status"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -3,28 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Admin Dashboard - Smart Menu Assistant</title>
+  <title>Admin Dashboard - Smart Menu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <div>
-        <p class="eyebrow">Restaurant Staff Portal</p>
-        <h1>Live Order Tracking</h1>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🍽️ SmartMenu Admin</a>
+      <div class="nav-links">
+        <a href="admin.html" class="active" data-i18n="navLiveOrders">Live Orders</a>
+        <a href="setup.html" data-i18n="navSetup">Table Setup</a>
       </div>
       <div class="topbar-actions">
-        <a href="index.html" class="ghost-button" style="text-decoration: none;">Back to Menu</a>
+        <div id="google_translate_element"></div>
       </div>
-    </header>
+    </div>
+  </nav>
 
+  <div class="app-shell">
     <main class="dashboard" style="grid-template-columns: 1fr;">
       <section class="panel">
         <div class="section-heading">
-          <h2>Active Orders</h2>
+          <div>
+            <p class="section-kicker">Restaurant Staff Portal</p>
+            <h2>Live Orders</h2>
+          </div>
           <button id="refreshBtn" class="secondary-button" style="min-height: 38px; padding: 6px 14px;">Refresh</button>
         </div>
         <div id="ordersContainer" class="menu-grid">
@@ -63,7 +69,7 @@
                   ${order.status}
                 </span>
               </div>
-              <h3 style="margin: 12px 0 4px; font-weight: 700; color: var(--text);">${order.itemName}</h3>
+              <h3 style="margin: 12px 0 4px; font-weight: 700; color: var(--text); font-family: 'Playfair Display', serif;">${order.itemName}</h3>
               <p style="margin: 0 0 16px; font-size: 0.9rem; color: var(--muted);">Order #${order.id} &bull; ${time} &bull; Rs ${order.price}</p>
               ${order.status === "pending" ? `
                 <button class="primary-button" onclick="updateStatus(${order.id}, 'completed')" style="width: 100%; min-height: 40px;">Mark Completed</button>
@@ -74,7 +80,7 @@
           `;
         }).join('');
       } catch (err) {
-        container.innerHTML = `<p class="muted" style="color: var(--accent)">Failed to load orders.</p>`;
+        container.innerHTML = `<p class="muted" style="color: var(--primary)">Failed to load orders.</p>`;
       }
     }
 
@@ -99,9 +105,14 @@
       });
     });
 
-    // Auto refresh every 5 seconds
     setInterval(fetchOrders, 5000);
     fetchOrders();
   </script>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

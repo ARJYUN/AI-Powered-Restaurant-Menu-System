@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recommendations - SmartMenu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🍽️ SmartMenu</a>
+      <div class="nav-links">
+        <a href="menu.html" data-i18n="navMenu">Menu</a>
+        <a href="recommendations.html" class="active" data-i18n="navPicks">Chef's Picks</a>
+        <a href="chatbot.html" data-i18n="navAssistant">Assistant</a>
+      </div>
+      <div class="topbar-actions">
+        <span class="table-pill" id="tableDisplay">Table 1</span>
+        <div id="google_translate_element"></div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="app-shell">
+    <main class="dashboard centered-dashboard">
+      <section class="panel recommendation-panel" aria-labelledby="recommendationTitle">
+        <p class="section-kicker" data-i18n="recommendationKicker">Personal choice support</p>
+        <h2 id="recommendationTitle" data-i18n="recommendationTitle">AI Recommendations</h2>
+        <div id="recommendationModule"></div>
+      </section>
+    </main>
+  </div>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript"
+    src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script type="module" src="app.js"></script>
+</body>
+
+</html>

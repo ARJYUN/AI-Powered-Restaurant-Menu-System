@@ -4,7 +4,7 @@ const fs = require("fs");
 const cors = require("cors");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 app.use(cors());
 
@@ -104,6 +104,71 @@ app.put("/api/orders/:id/status", (req, res) => {
 
   order.status = status;
   res.json(order);
+});
+
+// --- CHAT API ---
+const { GoogleGenAI } = require("@google/genai");
+require('dotenv').config();
+
+app.post("/api/chat", async (req, res) => {
+  const { message } = req.body;
+  if (!message) return res.status(400).json({ error: "Message is required" });
+
+  if (!process.env.GEMINI_API_KEY) {
+    return res.status(500).json({ reply: "API Key missing. Please add GEMINI_API_KEY to your .env file." });
+  }
+
+  try {
+    const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+    
+    const prompt = `
+You are a helpful, polite restaurant menu assistant for SmartMenu.
+Here is the restaurant's current menu in JSON format:
+${JSON.stringify(menu, null, 2)}
+
+A customer says: "${message}"
+
+Answer their question accurately using ONLY the menu data provided. 
+If they ask for recommendations, suggest items from the menu.
+If they ask about allergens or vegan options, check the dietary and allergens fields.
+Keep your response concise, friendly, and format it cleanly using plain text (avoid heavy markdown like ** or #).`;
+
+    const response = await ai.models.generateContent({
+      model: 'gemini-2.5-flash',
+      contents: prompt
+    });
+
+    const text = response.text;
+    res.json({ reply: text });
+
+  } catch (error) {
+    console.warn("Gemini API failed, using robust fallback logic...", error);
+    
+    // --- ROBUST FALLBACK LOGIC ---
+    const q = message.toLowerCase();
+    let reply = "I'm a little confused. You can ask me about vegan options, allergens, popular dishes, or cheap items!";
+    
+    if (q.includes("vegan")) {
+      const items = menu.filter((item) => item.dietary && item.dietary.includes("vegan")).map(i => i.name && i.name.en ? i.name.en : "Item").join(", ");
+      reply = items ? `Our vegan choices include: ${items}.` : "We don't have vegan options right now.";
+    } else if (q.includes("nut") || q.includes("allergen") || q.includes("allergy")) {
+      const items = menu.filter((item) => !item.allergens.includes("nuts")).map(i => i.name && i.name.en ? i.name.en : "Item").join(", ");
+      reply = `Dishes safe from nuts include: ${items}.`;
+    } else if (q.includes("recommend") || q.includes("popular")) {
+      const items = [...menu].sort((a, b) => b.popularity - a.popularity).slice(0, 3).map(i => i.name && i.name.en ? i.name.en : "Item").join(", ");
+      reply = `Our most popular dishes are: ${items}.`;
+    } else if (q.includes("under") || q.includes("cheap") || q.includes("budget")) {
+      const items = [...menu].sort((a, b) => a.price - b.price).slice(0, 3).map(i => `${i.name && i.name.en ? i.name.en : "Item"} (Rs ${i.price})`).join(", ");
+      reply = `Our most budget-friendly options are: ${items}.`;
+    } else {
+      const match = menu.find((item) => item.name && item.name.en && q.includes(item.name.en.toLowerCase()));
+      if (match) {
+        reply = `${match.name.en} costs Rs ${match.price}. ${match.description ? match.description.en : ""}`;
+      }
+    }
+    
+    res.json({ reply: reply });
+  }
 });
 
 app.listen(PORT, () => {

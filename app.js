@@ -39,6 +39,8 @@ let chatbotController;
 
 async function startApp() {
   state.menuItems = await loadMenuData();
+  setupNavLinks();
+  setupCustomerFlow();
   setupQrSystem();
   setupLanguageModule();
   setupFeatureModules();
@@ -46,17 +48,54 @@ async function startApp() {
   updateScreen();
 }
 
+function setupNavLinks() {
+  const params = new URLSearchParams(window.location.search);
+  const table = params.get("table");
+  if (!table) return;
+
+  const links = document.querySelectorAll(".nav-links a");
+  links.forEach(link => {
+    if (!link.href.includes("admin.html") && !link.href.includes("setup.html")) {
+      const url = new URL(link.href);
+      url.searchParams.set("table", table);
+      link.href = url.toString();
+    }
+  });
+}
+
+function setupCustomerFlow() {
+  const startBtn = document.getElementById("startOrderingBtn");
+  const tableInput = document.getElementById("customerTableInput");
+  
+  if (startBtn && tableInput) {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("table")) {
+      tableInput.value = params.get("table");
+    }
+    
+    startBtn.addEventListener("click", () => {
+      const table = tableInput.value || "1";
+      window.location.href = `menu.html?table=${table}`;
+    });
+  }
+}
+
 function setupOrdering() {
+  if (!elements.menuGrid) return;
+  const params = new URLSearchParams(window.location.search);
+  
   elements.menuGrid.addEventListener('click', async (e) => {
     if (e.target.classList.contains('order-btn')) {
       const btn = e.target;
       const itemId = btn.dataset.id;
       const itemName = btn.dataset.name;
       const price = parseFloat(btn.dataset.price);
-      const tableNumber = elements.tableInput.value || "1";
+      
+      // Use the URL param table, fallback to "1"
+      const tableNumber = params.get("table") || "1";
 
       btn.disabled = true;
-      btn.textContent = "Ordering...";
+      btn.textContent = t("btnOrdering", state.language);
 
       try {
         const res = await fetch("/api/orders", {
@@ -65,24 +104,24 @@ function setupOrdering() {
           body: JSON.stringify({ tableNumber, itemId, itemName, price })
         });
         if (res.ok) {
-          btn.textContent = "Ordered!";
+          btn.textContent = t("btnOrdered", state.language);
           btn.classList.replace("primary-button", "ghost-button");
           btn.style.color = "var(--ok)";
           btn.style.borderColor = "var(--ok)";
         } else {
-          btn.textContent = "Failed";
+          btn.textContent = t("btnFailed", state.language);
         }
       } catch (err) {
-        btn.textContent = "Error";
+        btn.textContent = t("btnError", state.language);
       }
       setTimeout(() => {
-        if (btn.textContent === "Ordered!") {
-          btn.textContent = "Order Again";
+        if (btn.textContent === t("btnOrdered", state.language)) {
+          btn.textContent = t("btnOrderAgain", state.language);
           btn.classList.replace("ghost-button", "primary-button");
           btn.style.color = "";
           btn.style.borderColor = "";
         } else {
-          btn.textContent = "Order Now";
+          btn.textContent = t("btnOrderNow", state.language);
         }
         btn.disabled = false;
       }, 3000);
@@ -91,7 +130,6 @@ function setupOrdering() {
 }
 
 async function loadMenuData() {
-  // The menu JSON is the shared data source used by every independent module.
   const response = await fetch("/api/menu");
   if (!response.ok) {
     throw new Error("Could not load menu data");
@@ -100,40 +138,40 @@ async function loadMenuData() {
 }
 
 function setupLanguageModule() {
-  initLanguageToggle({
-    container: elements.languageToggle,
-    initialLanguage: state.language,
-    onChange(language) {
-      state.language = language;
-      updateScreen();
-    }
-  });
+  // Manual language toggle replaced by Google Translate widget
+  state.language = 'en';
 }
 
 function setupFeatureModules() {
-  filterController = initFilters({
-    container: elements.filterModule,
-    menuItems: state.menuItems,
-    filters: state.filters,
-    getLanguage: () => state.language,
-    onChange(nextFilters) {
-      state.filters = nextFilters;
-      updateScreen();
-    }
-  });
+  if (elements.filterModule) {
+    filterController = initFilters({
+      container: elements.filterModule,
+      menuItems: state.menuItems,
+      filters: state.filters,
+      getLanguage: () => state.language,
+      onChange(nextFilters) {
+        state.filters = nextFilters;
+        updateScreen();
+      }
+    });
+  }
 
-  recommendationController = initRecommendations({
-    container: elements.recommendationModule,
-    getMenuItems: () => state.menuItems,
-    getLanguage: () => state.language
-  });
+  if (elements.recommendationModule) {
+    recommendationController = initRecommendations({
+      container: elements.recommendationModule,
+      getMenuItems: () => state.menuItems,
+      getLanguage: () => state.language
+    });
+  }
 
-  chatbotController = initChatbot({
-    container: elements.chatbotModule,
-    getMenuItems: () => state.menuItems,
-    getVisibleItems: () => state.visibleItems,
-    getLanguage: () => state.language
-  });
+  if (elements.chatbotModule) {
+    chatbotController = initChatbot({
+      container: elements.chatbotModule,
+      getMenuItems: () => state.menuItems,
+      getVisibleItems: () => state.visibleItems,
+      getLanguage: () => state.language
+    });
+  }
 }
 
 function updateScreen() {
@@ -148,6 +186,8 @@ function updateScreen() {
 }
 
 function renderMenu() {
+  if (!elements.menuCount || !elements.menuGrid) return;
+  
   elements.menuCount.textContent = t("itemsCount", state.language, {
     count: state.visibleItems.length
   });
@@ -178,7 +218,7 @@ function renderMenu() {
             <span style="width: ${item.spiceLevel * 20}%"></span>
           </div>
           <div class="tag-row">${dietaryTags}${allergyTags}</div>
-          <button class="primary-button order-btn" data-id="${item.id}" data-name="${itemName}" data-price="${item.price}" style="margin-top: auto; padding: 8px 12px; font-size: 0.95rem;">Order Now</button>
+          <button class="primary-button order-btn" data-id="${item.id}" data-name="${itemName}" data-price="${item.price}" style="margin-top: auto; padding: 8px 12px; font-size: 0.95rem;">${t("btnOrderNow", state.language)}</button>
         </div>
       </article>
     `;
@@ -186,6 +226,8 @@ function renderMenu() {
 }
 
 function setupQrSystem() {
+  if (!elements.tableInput || !elements.qrUrlInput || !elements.generateQrBtn || !elements.copyQrBtn) return;
+  
   const params = new URLSearchParams(window.location.search);
   const table = params.get("table") || "1";
   elements.tableInput.value = table;
@@ -203,17 +245,25 @@ function setupQrSystem() {
 }
 
 function getDefaultMenuUrl() {
-  // File URLs cannot be scanned from a phone, so the local server URL is shown while developing.
   if (window.location.protocol === "file:") {
-    return "http://localhost:8000/index.html";
+    return "http://localhost:3000/index.html";
   }
 
   const url = new URL(window.location.href);
   url.search = "";
   url.hash = "";
-  if (!url.pathname.endsWith("index.html")) {
-    url.pathname = `${url.pathname.replace(/\/$/, "")}/index.html`;
+  
+  // Replace the current file with index.html, or append if it's a directory
+  if (url.pathname.endsWith(".html")) {
+    const parts = url.pathname.split("/");
+    parts[parts.length - 1] = "index.html";
+    url.pathname = parts.join("/");
+  } else if (!url.pathname.endsWith("/")) {
+    url.pathname += "/index.html";
+  } else {
+    url.pathname += "index.html";
   }
+  
   return url.toString();
 }
 
@@ -224,6 +274,7 @@ function buildQrTargetUrl() {
 }
 
 function generateQrCode() {
+  if (!elements.qrImage || !elements.qrStatus) return;
   try {
     const targetUrl = buildQrTargetUrl();
     elements.qrImage.src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(targetUrl)}`;
@@ -235,14 +286,18 @@ function generateQrCode() {
 }
 
 async function copyQrLink() {
+  if (!elements.qrStatus) return;
   const targetUrl = buildQrTargetUrl();
   await navigator.clipboard.writeText(targetUrl);
   elements.qrStatus.textContent = t("linkCopied", state.language);
 }
 
 function updateTableDisplay() {
+  if (!elements.tableDisplay) return;
+  const params = new URLSearchParams(window.location.search);
+  const tableValue = elements.tableInput ? elements.tableInput.value : params.get("table");
   elements.tableDisplay.textContent = t("tableLabel", state.language, {
-    table: elements.tableInput.value || "1"
+    table: tableValue || "1"
   });
 }
 

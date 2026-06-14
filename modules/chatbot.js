@@ -1,124 +1,99 @@
-import { escapeHtml, formatCurrency, getLocalizedValue, t } from "./language.js";
+export function initChatbot({ container }) {
+  const messagesBox = container.querySelector("#chatMessages");
+  const inputField = container.querySelector("#chatInput");
+  const sendBtn = container.querySelector("#chatSend");
+  const quickActions = container.querySelectorAll(".quick-action-btn");
 
-export function initChatbot({ container, getMenuItems, getVisibleItems, getLanguage }) {
-  const messages = [];
+  if (!messagesBox || !inputField || !sendBtn) return;
 
-  function render() {
-    const language = getLanguage();
-    if (messages.length === 0) {
-      messages.push({ sender: "bot", text: t("chatbotWelcome", language) });
-    }
-
-    container.innerHTML = `
-      <div class="chat-window">
-        <div class="chat-messages" id="chatMessages">
-          ${messages.map((message) => `
-            <div class="message ${message.sender}">${escapeHtml(message.text)}</div>
-          `).join("")}
-        </div>
-
-        <div class="chip-row">
-          <button class="quick-question" type="button" data-question="vegan">${escapeHtml(t("askVegan", language))}</button>
-          <button class="quick-question" type="button" data-question="allergen">${escapeHtml(t("askAllergen", language))}</button>
-          <button class="quick-question" type="button" data-question="recommend">${escapeHtml(t("askRecommend", language))}</button>
-        </div>
-
-        <form class="chat-form">
-          <input id="chatInput" type="text" placeholder="${escapeHtml(t("chatPlaceholder", language))}" autocomplete="off">
-          <button class="chat-send" type="submit">${escapeHtml(t("send", language))}</button>
-        </form>
+  function appendUserMessage(text) {
+    const row = document.createElement("div");
+    row.className = "chat-row";
+    row.innerHTML = `
+      <div class="bot-avatar" style="visibility: hidden;">🤖</div>
+      <div class="chat-bubble user">
+        ${escapeHtml(text)}
       </div>
     `;
-
-    const messageBox = container.querySelector("#chatMessages");
-    messageBox.scrollTop = messageBox.scrollHeight;
+    messagesBox.appendChild(row);
+    messagesBox.scrollTop = messagesBox.scrollHeight;
   }
 
-  container.addEventListener("click", (event) => {
-    const button = event.target.closest("[data-question]");
-    if (!button) return;
-    const quickQuestions = {
-      vegan: "vegan options",
-      allergen: "avoid nuts",
-      recommend: "recommend food"
-    };
-    submitQuestion(quickQuestions[button.dataset.question]);
+  function appendBotMessage(text) {
+    const row = document.createElement("div");
+    row.className = "chat-row";
+    row.innerHTML = `
+      <div class="bot-avatar">🤖</div>
+      <div class="chat-bubble">
+        ${escapeHtml(text)}
+      </div>
+    `;
+    messagesBox.appendChild(row);
+    messagesBox.scrollTop = messagesBox.scrollHeight;
+  }
+
+  async function submitQuestion(question) {
+    appendUserMessage(question);
+    inputField.disabled = true;
+    sendBtn.disabled = true;
+    sendBtn.textContent = "· · ·";
+
+    try {
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: question })
+      });
+
+      const data = await response.json();
+      if (response.ok) {
+        appendBotMessage(data.reply);
+      } else {
+        appendBotMessage(data.reply || data.error || "Sorry, I am offline right now.");
+      }
+    } catch (error) {
+      appendBotMessage("Sorry, I couldn't reach the server.");
+    } finally {
+      inputField.disabled = false;
+      sendBtn.disabled = false;
+      sendBtn.textContent = "Send";
+      inputField.focus();
+    }
+  }
+
+  sendBtn.addEventListener("click", () => {
+    const q = inputField.value.trim();
+    if (!q) return;
+    inputField.value = "";
+    submitQuestion(q);
   });
 
-  container.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const input = container.querySelector("#chatInput");
-    const question = input.value.trim();
-    if (!question) return;
-    submitQuestion(question);
+  inputField.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      sendBtn.click();
+    }
   });
 
-  function submitQuestion(question) {
-    const language = getLanguage();
-    messages.push({ sender: "user", text: question });
-    messages.push({
-      sender: "bot",
-      text: createBotReply(question, getMenuItems(), getVisibleItems(), language)
+  quickActions.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const q = btn.dataset.query;
+      if (q) submitQuestion(q);
     });
-    render();
-  }
-
-  render();
+  });
 
   return {
-    refresh: render
+    refresh: () => {} // Nothing to refresh manually as we aren't re-rendering everything
   };
 }
 
-export function createBotReply(question, menuItems, visibleItems, language) {
-  const lowerQuestion = question.toLowerCase();
-
-  if (lowerQuestion.includes("vegan")) {
-    const items = menuItems.filter((item) => item.dietary.includes("vegan"));
-    return t("botVegan", language, { items: listItems(items, language) });
-  }
-
-  if (lowerQuestion.includes("nut") || lowerQuestion.includes("allergen") || lowerQuestion.includes("allergy")) {
-    const allergen = lowerQuestion.includes("dairy") ? "dairy" : lowerQuestion.includes("gluten") ? "gluten" : "nuts";
-    const items = menuItems.filter((item) => !item.allergens.includes(allergen));
-    return t("botAllergen", language, {
-      allergen: t(allergen, language),
-      items: listItems(items, language)
-    });
-  }
-
-  if (lowerQuestion.includes("cheap") || lowerQuestion.includes("budget") || lowerQuestion.includes("price")) {
-    const items = [...menuItems].sort((a, b) => a.price - b.price).slice(0, 3);
-    return t("botBudget", language, { items: listItemsWithPrices(items, language) });
-  }
-
-  if (lowerQuestion.includes("spicy") || lowerQuestion.includes("spice")) {
-    const items = menuItems.filter((item) => item.spiceLevel >= 3);
-    return t("botSpicy", language, { items: listItems(items, language) });
-  }
-
-  if (lowerQuestion.includes("recommend") || lowerQuestion.includes("suggest") || lowerQuestion.includes("popular")) {
-    const items = [...visibleItems].sort((a, b) => b.popularity - a.popularity).slice(0, 3);
-    return t("botRecommend", language, { items: listItems(items, language) });
-  }
-
-  const matchedItem = menuItems.find((item) => {
-    return Object.values(item.name).some((name) => lowerQuestion.includes(name.toLowerCase()));
-  });
-
-  if (matchedItem) {
-    return `${getLocalizedValue(matchedItem.name, language)}: ${getLocalizedValue(matchedItem.description, language)} ${formatCurrency(matchedItem.price)}.`;
-  }
-
-  return t("botFallback", language);
-}
-
-function listItems(items, language) {
-  if (items.length === 0) return t("noneFound", language);
-  return items.slice(0, 4).map((item) => getLocalizedValue(item.name, language)).join(", ");
-}
-
-function listItemsWithPrices(items, language) {
-  if (items.length === 0) return t("noneFound", language);
-  return items.map((item) => `${getLocalizedValue(item.name, language)} (${formatCurrency(item.price)})`).join(", ");
+function escapeHtml(text) {
+  const map = {
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  };
+  return text.replace(/[&<>"']/g, function(m) { return map[m]; });
 }

@@ -1112,13 +1112,13 @@
     "id": "veg-quesadilla",
     "name": {
       "en": "Veg Quesadilla",
-      "hi": "Veg Quesadilla",
-      "ml": "Veg Quesadilla"
+      "hi": "वेज क्साडिला",
+      "ml": "വെജ് ക്വെസാഡില്ല"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Veg Quesadilla.",
-      "hi": "Swadisht aur taja Veg Quesadilla.",
-      "ml": "Ruchikaramaya Veg Quesadilla."
+      "hi": "एक बहुत ही स्वादिष्ट और ताज़ा वेज क्साडिला।",
+      "ml": "വളരെ സ്വാദിഷ്ടവും പുതിയതുമായ വെജ് ക്വെസാഡില്ല."
     },
     "category": "mainCourse",
     "price": 190,
@@ -1139,13 +1139,13 @@
     "id": "chicken-fajitas",
     "name": {
       "en": "Chicken Fajitas",
-      "hi": "Chicken Fajitas",
-      "ml": "Chicken Fajitas"
+      "hi": "चिकन फजीता",
+      "ml": "ചിക്കൻ ഫജിതാസ്"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Chicken Fajitas.",
-      "hi": "Swadisht aur taja Chicken Fajitas.",
-      "ml": "Ruchikaramaya Chicken Fajitas."
+      "hi": "स्वादिष्ट और ताज़ा चिकन फजीता।",
+      "ml": "സ്വാദിഷ്ടവും പുതിയതുമായ ചിക്കൻ ഫജിതാസ്."
     },
     "category": "mainCourse",
     "price": 270,
@@ -1167,13 +1167,13 @@
     "id": "beef-steak",
     "name": {
       "en": "Beef Steak",
-      "hi": "Beef Steak",
-      "ml": "Beef Steak"
+      "hi": "बीफ स्टेक",
+      "ml": "ബീഫ് സ്റ്റീക്ക്"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Beef Steak.",
-      "hi": "Swadisht aur taja Beef Steak.",
-      "ml": "Ruchikaramaya Beef Steak."
+      "hi": "एक बहुत ही स्वादिष्ट और ताज़ा बीफ स्टेक।",
+      "ml": "സ്വാദിഷ്ടമായ ബീഫ് സ്റ്റീക്ക്."
     },
     "category": "mainCourse",
     "price": 380,
@@ -1195,13 +1195,13 @@
     "id": "bbq-pork-ribs",
     "name": {
       "en": "BBQ Pork Ribs",
-      "hi": "BBQ Pork Ribs",
-      "ml": "BBQ Pork Ribs"
+      "hi": "बीबीक्यू पोर्क रिब्स",
+      "ml": "ബാർബിക്യൂ പോർക്ക് റിബ്സ്"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of BBQ Pork Ribs.",
-      "hi": "Swadisht aur taja BBQ Pork Ribs.",
-      "ml": "Ruchikaramaya BBQ Pork Ribs."
+      "hi": "स्वादिष्ट और मसालेदार बीबीक्यू पोर्क रिब्स।",
+      "ml": "സ്വാദിഷ്ടമായ ബാർബിക്യൂ പോർക്ക് റിബ്സ്."
     },
     "category": "breakfast",
     "price": 320,
@@ -1223,13 +1223,13 @@
     "id": "roast-chicken",
     "name": {
       "en": "Roast Chicken",
-      "hi": "Roast Chicken",
-      "ml": "Roast Chicken"
+      "hi": "रोस्ट चिकन",
+      "ml": "റോസ്റ്റ് ചിക്കൻ"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Roast Chicken.",
-      "hi": "Swadisht aur taja Roast Chicken.",
-      "ml": "Ruchikaramaya Roast Chicken."
+      "hi": "स्वादिष्ट और ताज़ा रोस्ट चिकन।",
+      "ml": "സ്വാദിഷ്ടമായ റോസ്റ്റ് ചിക്കൻ."
     },
     "category": "mainCourse",
     "price": 250,
@@ -1251,13 +1251,13 @@
     "id": "blueberry-pancakes",
     "name": {
       "en": "Blueberry Pancakes",
-      "hi": "Blueberry Pancakes",
-      "ml": "Blueberry Pancakes"
+      "hi": "ब्लूबेरी पैनकेक",
+      "ml": "ബ്ലൂബെറി പാൻകേക്ക്"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Blueberry Pancakes.",
-      "hi": "Swadisht aur taja Blueberry Pancakes.",
-      "ml": "Ruchikaramaya Blueberry Pancakes."
+      "hi": "मीठे और स्वादिष्ट ब्लूबेरी पैनकेक।",
+      "ml": "മധുരമുള്ള ബ്ലൂബെറി പാൻകേക്ക്."
     },
     "category": "breakfast",
     "price": 330,
@@ -1278,13 +1278,13 @@
     "id": "belgian-waffles",
     "name": {
       "en": "Belgian Waffles",
-      "hi": "Belgian Waffles",
-      "ml": "Belgian Waffles"
+      "hi": "बेल्जियन वाफल्स",
+      "ml": "ബെൽജിയൻ വാഫിൾസ്"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Belgian Waffles.",
-      "hi": "Swadisht aur taja Belgian Waffles.",
-      "ml": "Ruchikaramaya Belgian Waffles."
+      "hi": "कुरकुरे और स्वादिष्ट बेल्जियन वाफल्स।",
+      "ml": "സ്വാദിഷ്ടമായ ബെൽജിയൻ വാഫിൾസ്."
     },
     "category": "breakfast",
     "price": 180,
@@ -1306,13 +1306,13 @@
     "id": "new-york-cheesecake",
     "name": {
       "en": "New York Cheesecake",
-      "hi": "New York Cheesecake",
-      "ml": "New York Cheesecake"
+      "hi": "न्यू यॉर्क चीज़केक",
+      "ml": "ന്യൂയോർക്ക് ചീസ്കേക്ക്"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of New York Cheesecake.",
-      "hi": "Swadisht aur taja New York Cheesecake.",
-      "ml": "Ruchikaramaya New York Cheesecake."
+      "hi": "मीठा और ताज़ा न्यू यॉर्क चीज़केक।",
+      "ml": "മധുരമുള്ള ന്യൂയോർക്ക് ചീസ്കേക്ക്."
     },
     "category": "breakfast",
     "price": 170,
@@ -1332,13 +1332,13 @@
     "id": "tiramisu",
     "name": {
       "en": "Tiramisu",
-      "hi": "Tiramisu",
-      "ml": "Tiramisu"
+      "hi": "तिरामिसू",
+      "ml": "ടിറാമിസു"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Tiramisu.",
-      "hi": "Swadisht aur taja Tiramisu.",
-      "ml": "Ruchikaramaya Tiramisu."
+      "hi": "स्वादिष्ट इतालवी तिरामिसू डेज़र्ट।",
+      "ml": "സ്വാദിഷ്ടമായ ടിറാമിസു ഡിസേർട്ട്."
     },
     "category": "dessert",
     "price": 220,
@@ -1360,13 +1360,13 @@
     "id": "ice-cream-sundae",
     "name": {
       "en": "Ice Cream Sundae",
-      "hi": "Ice Cream Sundae",
-      "ml": "Ice Cream Sundae"
+      "hi": "आइसक्रीम संडे",
+      "ml": "ഐസ്ക്രീം സൺഡേ"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Ice Cream Sundae.",
-      "hi": "Swadisht aur taja Ice Cream Sundae.",
-      "ml": "Ruchikaramaya Ice Cream Sundae."
+      "hi": "ठंडी और मीठी आइसक्रीम संडे।",
+      "ml": "മധുരമുള്ള ഐസ്ക്രീം സൺഡേ."
     },
     "category": "dessert",
     "price": 350,
@@ -1390,13 +1390,13 @@
     "id": "fresh-fruit-platter",
     "name": {
       "en": "Fresh Fruit Platter",
-      "hi": "Fresh Fruit Platter",
-      "ml": "Fresh Fruit Platter"
+      "hi": "ताज़ा फलों की थाली",
+      "ml": "ഫ്രഷ് ഫ്രൂട്ട് പ്ലാറ്റർ"
     },
     "description": {
       "en": "A highly requested and freshly prepared portion of Fresh Fruit Platter.",
-      "hi": "Swadisht aur taja Fresh Fruit Platter.",
-      "ml": "Ruchikaramaya Fresh Fruit Platter."
+      "hi": "स्वस्थ और ताज़ा फलों की थाली।",
+      "ml": "ആരോഗ്യകരമായ ഫ്രഷ് ഫ്രൂട്ട് പ്ലാറ്റർ."
     },
     "category": "dessert",
     "price": 250,
