@@ -78,7 +78,7 @@ export function recommendItems(menuItems, preferences) {
   return menuItems
     .map((item) => {
       let rawScore = 0;
-      
+
       const isVeg = item.dietary && (item.dietary.includes("vegetarian") || item.dietary.includes("vegan"));
       const isHealthy = item.tags && (item.tags.includes("healthy") || item.tags.includes("highProtein"));
       const isSpicy = item.spiceLevel >= 3;
@@ -120,7 +120,7 @@ function recommendationCard(item, preferences, language) {
   if (preferences.diet !== "any" && ((preferences.diet === "veg" && isVeg) || (preferences.diet === "non-veg" && !isVeg))) reasons.push("diet");
   if (preferences.health !== "any" && ((preferences.health === "healthy" && isHealthy) || (preferences.health === "normal" && !isHealthy))) reasons.push("health preferences");
   if (preferences.spice !== "any" && ((preferences.spice === "spicy" && isSpicy) || (preferences.spice === "mild" && !isSpicy))) reasons.push("spice levels");
-  
+
   if (reasons.length === 0) reasons.push(t("recommendedForYou", language));
 
   return `

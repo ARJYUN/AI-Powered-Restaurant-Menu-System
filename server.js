@@ -174,3 +174,5 @@ Keep your response concise, friendly, and format it cleanly using plain text (av
 app.listen(PORT, () => {
   console.log(`Server running on port http://localhost:${PORT}`);
 });
+
+module.exports = app;
